@@ -1,5 +1,9 @@
 # Protein Conformational Analysis Toolkit
 
+![CI](https://github.com/AHS9877/protein-conformational-toolkit/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/python-3.12-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 A structural-bioinformatics toolkit for comparing multiple conformational
 states of a protein — implemented from first principles (Kabsch
 superposition, RMSD, contact maps, pore-radius profiling, PCA of a
