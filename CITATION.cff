@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Protein Conformational Analysis Toolkit"
+type: software
+authors:
+  - family-names: "Soltani"
+    given-names: "Amirhossein"
+repository-code: "https://github.com/AHS9877/protein-conformational-toolkit"
+license: MIT
+abstract: >-
+  Structural-bioinformatics toolkit for comparing protein conformational
+  states, including a reproducible real-data analysis of zebrafish P2X4
+  closed apo (PDB 4DW0) and ATP-bound open (PDB 4DW1) crystal structures.
+keywords:
+  - structural bioinformatics
+  - protein conformation
+  - P2X4
+  - Kabsch algorithm
+  - RMSD
+  - ion channel
