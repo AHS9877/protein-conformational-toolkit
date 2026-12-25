@@ -1,0 +1,135 @@
+{
+  "structures": {
+    "closed_apo": {
+      "pdb_id": "4DW0",
+      "description": "Zebrafish P2X4, apo closed state",
+      "resolution_angstrom": 2.9,
+      "modelled_chain_a_ca_residues": 330
+    },
+    "open_atp_bound": {
+      "pdb_id": "4DW1",
+      "description": "Zebrafish P2X4, ATP-bound open state",
+      "resolution_angstrom": 2.8,
+      "modelled_chain_a_ca_residues": 324
+    }
+  },
+  "common_ca_residues": 324,
+  "ca_rmsd_after_kabsch_angstrom": 1.8065385173538264,
+  "median_ca_displacement_angstrom": 0.8929585614000562,
+  "maximum_ca_displacement_angstrom": 9.676663018014587,
+  "most_mobile_residues": [
+    {
+      "residue": 359,
+      "residue_name": "ILE",
+      "ca_displacement_angstrom": 9.676663018014587
+    },
+    {
+      "residue": 290,
+      "residue_name": "ASN",
+      "ca_displacement_angstrom": 8.061312398908216
+    },
+    {
+      "residue": 358,
+      "residue_name": "TRP",
+      "ca_displacement_angstrom": 7.730538080688417
+    },
+    {
+      "residue": 142,
+      "residue_name": "ALA",
+      "ca_displacement_angstrom": 6.895241017921592
+    },
+    {
+      "residue": 36,
+      "residue_name": "ARG",
+      "ca_displacement_angstrom": 5.883650530821443
+    },
+    {
+      "residue": 285,
+      "residue_name": "LYS",
+      "ca_displacement_angstrom": 5.807490860517075
+    },
+    {
+      "residue": 287,
+      "residue_name": "PRO",
+      "ca_displacement_angstrom": 5.78773723706702
+    },
+    {
+      "residue": 288,
+      "residue_name": "ASP",
+      "ca_displacement_angstrom": 5.643341230333459
+    },
+    {
+      "residue": 291,
+      "residue_name": "VAL",
+      "ca_displacement_angstrom": 5.515067402490891
+    },
+    {
+      "residue": 357,
+      "residue_name": "ASP",
+      "ca_displacement_angstrom": 5.506386046094133
+    }
+  ],
+  "asp59_intersubunit_ca_distance_angstrom": {
+    "closed_apo": 15.023306721872315,
+    "open_atp_bound": 25.47085229263989,
+    "change_open_minus_closed": 10.447545570767575
+  },
+  "pore_lining_residue_radii": [
+    {
+      "residue": 340,
+      "closed_mean_ca_radius_angstrom": 4.846502588459275,
+      "open_mean_ca_radius_angstrom": 11.377053074052618,
+      "change_angstrom": 6.530550485593343
+    },
+    {
+      "residue": 344,
+      "closed_mean_ca_radius_angstrom": 3.487893388410972,
+      "open_mean_ca_radius_angstrom": 7.391668791659552,
+      "change_angstrom": 3.9037754032485803
+    },
+    {
+      "residue": 347,
+      "closed_mean_ca_radius_angstrom": 3.2941397111110233,
+      "open_mean_ca_radius_angstrom": 6.438507643226408,
+      "change_angstrom": 3.1443679321153843
+    },
+    {
+      "residue": 351,
+      "closed_mean_ca_radius_angstrom": 9.749040583337283,
+      "open_mean_ca_radius_angstrom": 7.622353305294563,
+      "change_angstrom": -2.12668727804272
+    },
+    {
+      "residue": 355,
+      "closed_mean_ca_radius_angstrom": 15.661494576940967,
+      "open_mean_ca_radius_angstrom": 9.598835191876367,
+      "change_angstrom": -6.062659385064601
+    }
+  ],
+  "gate_residue_radii": [
+    {
+      "residue": 347,
+      "closed_mean_ca_radius_angstrom": 3.2941397111110233,
+      "open_mean_ca_radius_angstrom": 6.438507643226408,
+      "change_angstrom": 3.1443679321153843
+    },
+    {
+      "residue": 351,
+      "closed_mean_ca_radius_angstrom": 9.749040583337283,
+      "open_mean_ca_radius_angstrom": 7.622353305294563,
+      "change_angstrom": -2.12668727804272
+    }
+  ],
+  "contacts_ca_cutoff_8_angstrom_min_sequence_separation_4": {
+    "closed_contacts": 784,
+    "open_contacts": 780,
+    "gained_in_open": 50,
+    "lost_in_open": 54,
+    "retained": 730
+  },
+  "interpretation_limits": [
+    "C-alpha geometry only; side-chain and solvent-accessible pore radii are not calculated.",
+    "The TM2 radius is measured to the local threefold axis and is a proxy for expansion, not a HOLE pore profile.",
+    "Crystal structures are static endpoints and do not establish a transition pathway or kinetics."
+  ]
+}
